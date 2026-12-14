@@ -1,128 +1,665 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HUNANIMA - Machines Agricoles Simples</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LINENINE GROUP LLC | Strategic Holdings, Brand Architecture &amp; Advisory</title>
+  <meta name="description" content="Private independent strategic holdings, brand architecture, and venture operations group located in Roswell, Georgia." />
+
+  <!-- Google Fonts: Bodoni Moda, Inter & Space Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            voidBlack: '#09090B',
+            slateSurface: '#141418',
+            alabaster: '#FAFAFA',
+            stoneTint: '#EFEFF2',
+            cobaltSpark: {
+              DEFAULT: '#2563EB',
+              light: '#60A5FA',
+              dark: '#1D4ED8',
+            },
+            chromeSilver: '#A1A1AA',
+          },
+          fontFamily: {
+            editorial: ['"Bodoni Moda"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', 'sans-serif'],
+            mono: ['"Space Mono"', 'monospace'],
+          },
+          boxShadow: {
+            'monolith': '0 24px 50px -14px rgba(9, 9, 11, 0.16)',
+            'cobalt-aura': '0 0 42px -10px rgba(37, 99, 235, 0.45)',
+          }
+        }
+      }
+    }
+  </script>
+
   <style>
     body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background-color: #fefefe;
-      color: #333;
+      background-color: #FAFAFA;
+      color: #09090B;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
     }
-    header {
-      background-color: #2e7d32; /* Vert foncé */
-      color: #fdd835; /* Jaune vif */
-      padding: 20px;
-      text-align: center;
+
+    .architectural-lines {
+      background-image: linear-gradient(to right, rgba(9, 9, 11, 0.05) 1px, transparent 1px);
+      background-size: 11.111% 100%;
     }
-    header h1 {
-      margin: 0;
-      font-size: 2.5em;
-    }
-    header p {
-      margin: 5px 0 0;
-      font-size: 1.2em;
-    }
-    nav {
-      background-color: #fdd835;
-      padding: 10px;
-      text-align: center;
-    }
-    nav a {
-      margin: 0 15px;
-      text-decoration: none;
-      font-weight: bold;
-      color: #2e7d32;
-    }
-    .hero {
-      background: url('https://i.pinimg.com/550x/a9/df/51/a9df5172829f8c05f5b92f97553d41ae.jpg') no-repeat center center/cover;
-      height: 350px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: white;
-      text-shadow: 2px 2px 4px #000;
-      font-size: 2em;
-    }
-    section {
-      padding: 50px 20px;
-      text-align: center;
-    }
-    section h2 {
-      color: #2e7d32;
-      margin-bottom: 20px;
-    }
-    .gallery {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 20px;
-    }
-    .gallery img {
-      width: 280px;
-      height: 180px;
-      object-fit: cover;
-      border-radius: 8px;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-    }
-    footer {
-      background-color: #2e7d32;
-      color: #fff;
-      text-align: center;
-      padding: 20px;
-    }
-    footer p {
-      margin: 5px 0;
+
+    .line-number-badge {
+      font-variant-numeric: tabular-nums;
     }
   </style>
 </head>
-<body>
+<body class="antialiased selection:bg-cobaltSpark selection:text-white">
 
-  <header>
-    <h1>HUNANIMA</h1>
-    <p>Machines Agricoles Simples et Fiables</p>
+  <!-- ARCHITECTURAL TOP HEADER -->
+  <header class="sticky top-0 z-50 bg-voidBlack/95 backdrop-blur-md text-alabaster border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Brand Geometric 9-Line Monogram -->
+      <a href="#top" class="flex items-center gap-3.5 group">
+        <div class="w-11 h-11 rounded-xl bg-slateSurface border border-white/15 flex items-center justify-center group-hover:border-cobaltSpark transition-colors">
+          <svg class="w-6 h-6 text-cobaltSpark-light" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 5H20M4 9H14M4 13H20M4 17H11M17 9V19" stroke="currentColor" stroke-width="2" stroke-linecap="square"/>
+          </svg>
+        </div>
+        <div>
+          <span class="block font-editorial text-lg sm:text-xl font-bold tracking-wider text-white leading-none">LINENINE GROUP LLC</span>
+          <span class="block font-mono text-[10px] uppercase tracking-[0.26em] text-chromeSilver mt-1">Roswell, GA &bull; Line 09 Studio</span>
+        </div>
+      </a>
+
+      <!-- Minimalist Nav Links -->
+      <nav class="hidden md:flex items-center gap-8 font-mono text-xs uppercase tracking-widest text-chromeSilver">
+        <a href="#matrix" class="hover:text-white transition-colors">01. Divisions</a>
+        <a href="#gallery" class="hover:text-white transition-colors">02. Portfolio</a>
+        <a href="#roswell" class="hover:text-white transition-colors">03. Registry &amp; Policy</a>
+        <a href="#contact" class="hover:text-white transition-colors">04. Direct Line</a>
+      </nav>
+
+      <!-- Action Controls -->
+      <div class="hidden sm:flex items-center gap-3">
+        <a href="tel:+16675250030" class="font-mono text-xs text-chromeSilver hover:text-white px-3.5 py-2 rounded-lg border border-white/15 transition-colors">
+          +1 (667) 525-0030
+        </a>
+        <a href="#contact" class="px-5 py-2.5 rounded-lg bg-cobaltSpark hover:bg-cobaltSpark-dark text-white font-mono font-bold text-xs uppercase tracking-wider transition-all shadow-cobalt-aura">
+          Connect
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="menu-toggle" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg border border-white/20 text-white">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-drawer" class="hidden md:hidden bg-slateSurface border-t border-white/10 px-6 py-5 space-y-4">
+      <a href="#matrix" class="block font-mono text-xs uppercase tracking-widest text-alabaster hover:text-cobaltSpark-light">01. Nine-Point Divisions</a>
+      <a href="#gallery" class="block font-mono text-xs uppercase tracking-widest text-alabaster hover:text-cobaltSpark-light">02. Visual Monograph</a>
+      <a href="#roswell" class="block font-mono text-xs uppercase tracking-widest text-alabaster hover:text-cobaltSpark-light">03. Roswell Office &amp; Privacy</a>
+      <a href="#contact" class="block font-mono text-xs uppercase tracking-widest text-alabaster hover:text-cobaltSpark-light">04. Direct Line</a>
+      <div class="pt-3 border-t border-white/15 flex flex-col gap-1.5 font-mono text-xs">
+        <a href="tel:+16675250030" class="text-chromeSilver">+1 (667) 525-0030</a>
+        <a href="mailto:contact@linenine.org" class="text-cobaltSpark-light">contact@linenine.org</a>
+      </div>
+    </div>
   </header>
 
-  <nav>
-    <a href="#about">À propos</a>
-    <a href="#gallery">Galerie</a>
-    <a href="#contact">Contact</a>
-  </nav>
+  <main id="top">
+    <!-- ===================================================================== -->
+    <!-- SECTION 1: SWISS MONOLITH HERO WITH 9-LINE INTERACTIVE INDEX          -->
+    <!-- ===================================================================== -->
+    <section class="relative py-16 lg:py-24 architectural-lines border-b border-voidBlack/10 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Top Architectural Coordinate Bar -->
+        <div class="flex flex-wrap items-center justify-between gap-4 pb-6 mb-12 border-b border-voidBlack/15 font-mono text-[11px] uppercase tracking-[0.22em] text-voidBlack/60">
+          <span>Private Independent &bull; Roswell, Georgia</span>
+          <span>12010 Crabapple Lake Dr &bull; 30076</span>
+        </div>
 
-  <div class="hero">
-    <p>Votre partenaire pour des machines agricoles durables</p>
-  </div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <!-- Left Typography Column -->
+          <div class="lg:col-span-7 space-y-7">
+            <h1 class="font-editorial text-5xl sm:text-6xl lg:text-[72px] font-bold leading-[1.01] tracking-tight text-voidBlack">
+              Precision <span class="italic font-medium text-cobaltSpark">Structure.</span><br>
+              Modern Enterprise.
+            </h1>
 
-  <section id="about">
-    <h2>À propos de nous</h2>
-    <p>
-      Chez <strong>HUNANIMA</strong>, nous nous spécialisons dans la fabrication et la distribution de 
-      <strong>machines agricoles simples</strong> pour faciliter le travail des agriculteurs. 
-      Nos solutions combinent <em>durabilité, efficacité et innovation</em> afin de répondre aux besoins de toutes les exploitations.
-    </p>
-  </section>
+            <p class="text-base sm:text-lg text-voidBlack/75 max-w-xl leading-relaxed">
+              <strong class="text-voidBlack font-semibold">LINENINE GROUP LLC</strong> is a private independent strategic operations, venture development, and brand holdings firm based in Roswell, Georgia—built on clarity, execution discipline, and clean architectural thinking.
+            </p>
 
-  <section id="gallery">
-    <h2>Nos Machines</h2>
-    <div class="gallery">
-      <img src="http://ogden_images.s3.amazonaws.com/www.motherearthnews.com/images/2014/11/22234423/Boaz-Mini-Combine-jpg.jpg" alt="Mini moissonneuse">
-      <img src="https://krs-agro.ru/products/zagotovka_kormov/elho/19/7.jpg" alt="Machine agricole">
-      <img src="https://img.mod-network.net/files/images/6218ac69d37fb/SimpleFarmSilov1000_6222.jpg" alt="Équipement agricole simple">
+            <div class="flex flex-wrap items-center gap-4 pt-1">
+              <a href="#contact" class="inline-flex items-center gap-2.5 px-7 py-4 rounded-xl bg-voidBlack hover:bg-cobaltSpark text-white font-mono text-xs uppercase tracking-wider transition-colors">
+                Open Direct Line
+                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+              </a>
+              <button type="button" id="hero-copy-btn" class="inline-flex items-center gap-2.5 px-5 py-4 rounded-xl border border-voidBlack/20 bg-white hover:border-cobaltSpark text-voidBlack font-mono text-xs transition-colors">
+                <i data-lucide="copy" class="w-3.5 h-3.5 text-cobaltSpark"></i>
+                <span>contact@linenine.org</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Architectural Visual & Interactive Line Readout -->
+          <div class="lg:col-span-5 space-y-5">
+            <div class="relative rounded-2xl overflow-hidden border border-voidBlack/15 shadow-monolith group cursor-pointer lightbox-open" data-img="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=85" data-caption="LINENINE GROUP LLC — Modern Architectural Precision">
+              <img 
+                src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=85" 
+                alt="Clean geometric glass and steel architectural lines" 
+                class="w-full h-80 object-cover object-center grayscale contrast-125 group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-voidBlack/85 via-transparent to-transparent"></div>
+              <div class="absolute bottom-5 left-5 right-5 flex items-end justify-between text-white">
+                <div>
+                  <span class="font-mono text-[10px] uppercase tracking-[0.24em] text-cobaltSpark-light block">North Fulton Corridor</span>
+                  <span class="font-editorial text-xl font-bold">Roswell, Georgia</span>
+                </div>
+                <span class="font-mono text-xs px-3 py-1 rounded bg-white/15 backdrop-blur-md">LINE // 09</span>
+              </div>
+            </div>
+
+            <!-- Interactive Quick-Jump Line Selector -->
+            <div class="p-5 rounded-2xl bg-voidBlack text-alabaster border border-voidBlack">
+              <div class="flex items-center justify-between mb-3">
+                <span class="font-mono text-[10px] uppercase tracking-[0.22em] text-cobaltSpark-light">Interactive Framework</span>
+                <span id="line-tag" class="font-mono text-xs text-chromeSilver">01 / 09</span>
+              </div>
+              <div class="grid grid-cols-9 gap-1.5 mb-4">
+                <button type="button" data-line="0" class="line-pill py-1.5 rounded font-mono text-xs font-bold bg-cobaltSpark text-white transition-colors">01</button>
+                <button type="button" data-line="1" class="line-pill py-1.5 rounded font-mono text-xs font-bold bg-slateSurface text-chromeSilver hover:text-white transition-colors">02</button>
+                <button type="button" data-line="2" class="line-pill py-1.5 rounded font-mono text-xs font-bold bg-slateSurface text-chromeSilver hover:text-white transition-colors">03</button>
+                <button type="button" data-line="3" class="line-pill py-1.5 rounded font-mono text-xs font-bold bg-slateSurface text-chromeSilver hover:text-white transition-colors">04</button>
+                <button type="button" data-line="4" class="line-pill py-1.5 rounded font-mono text-xs font-bold bg-slateSurface text-chromeSilver hover:text-white transition-colors">05</button>
+                <button type="button" data-line="5" class="line-pill py-1.5 rounded font-mono text-xs font-bold bg-slateSurface text-chromeSilver hover:text-white transition-colors">06</button>
+                <button type="button" data-line="6" class="line-pill py-1.5 rounded font-mono text-xs font-bold bg-slateSurface text-chromeSilver hover:text-white transition-colors">07</button>
+                <button type="button" data-line="7" class="line-pill py-1.5 rounded font-mono text-xs font-bold bg-slateSurface text-chromeSilver hover:text-white transition-colors">08</button>
+                <button type="button" data-line="8" class="line-pill py-1.5 rounded font-mono text-xs font-bold bg-slateSurface text-chromeSilver hover:text-white transition-colors">09</button>
+              </div>
+              <h2 id="line-title" class="font-editorial text-xl font-bold text-white">Line 01: Venture Conception</h2>
+              <p id="line-desc" class="text-xs text-chromeSilver mt-1 leading-relaxed">
+                Identifying high-conviction commercial niches and structuring lean, resilient operating entities from the ground up.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 2: THREE CORE OPERATING DIVISIONS                             -->
+    <!-- ===================================================================== -->
+    <section id="matrix" class="py-20 bg-stoneTint border-b border-voidBlack/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+          <div>
+            <span class="font-mono text-xs uppercase tracking-[0.25em] text-cobaltSpark font-bold block mb-1">01 / Core Practice</span>
+            <h2 class="font-editorial text-4xl sm:text-5xl font-bold text-voidBlack">
+              Three Pillars of Execution
+            </h2>
+          </div>
+          <p class="text-sm text-voidBlack/70 max-w-md">
+            LINENINE GROUP LLC bridges strategic ideation, digital brand systems, and disciplined business administration.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+          <!-- Pillar 1 -->
+          <div class="rounded-2xl bg-white border border-voidBlack/10 p-8 shadow-sm hover:shadow-monolith transition-all flex flex-col justify-between space-y-6">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-xs font-bold text-cobaltSpark">LINES 01 — 03</span>
+                <div class="w-10 h-10 rounded-lg bg-voidBlack text-white flex items-center justify-center">
+                  <i data-lucide="layers" class="w-5 h-5"></i>
+                </div>
+              </div>
+              <h3 class="font-editorial text-2xl font-bold text-voidBlack">Venture &amp; Brand Architecture</h3>
+              <p class="text-sm text-voidBlack/75 leading-relaxed">
+                Designing cohesive visual identities, digital storefronts, and structured commercial roadmaps for independent brands and emerging ventures.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-voidBlack/10 font-mono text-[11px] uppercase tracking-wider text-voidBlack/55">
+              Identity &bull; Positioning &bull; Launch
+            </div>
+          </div>
+
+          <!-- Pillar 2 -->
+          <div class="rounded-2xl bg-voidBlack text-alabaster border border-voidBlack p-8 shadow-monolith flex flex-col justify-between space-y-6">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-xs font-bold text-cobaltSpark-light">LINES 04 — 06</span>
+                <div class="w-10 h-10 rounded-lg bg-cobaltSpark text-white flex items-center justify-center">
+                  <i data-lucide="compass" class="w-5 h-5"></i>
+                </div>
+              </div>
+              <h3 class="font-editorial text-2xl font-bold text-white">Strategic Operations &amp; Advisory</h3>
+              <p class="text-sm text-chromeSilver leading-relaxed">
+                Streamlining operational workflows, counterparty coordination, and multi-project governance with precision and accountability.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-white/10 font-mono text-[11px] uppercase tracking-wider text-cobaltSpark-light">
+              Systems &bull; Governance &bull; Execution
+            </div>
+          </div>
+
+          <!-- Pillar 3 -->
+          <div class="rounded-2xl bg-white border border-voidBlack/10 p-8 shadow-sm hover:shadow-monolith transition-all flex flex-col justify-between space-y-6">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-xs font-bold text-cobaltSpark">LINES 07 — 09</span>
+                <div class="w-10 h-10 rounded-lg bg-voidBlack text-white flex items-center justify-center">
+                  <i data-lucide="grid" class="w-5 h-5"></i>
+                </div>
+              </div>
+              <h3 class="font-editorial text-2xl font-bold text-voidBlack">Digital Assets &amp; Holdings</h3>
+              <p class="text-sm text-voidBlack/75 leading-relaxed">
+                Curating, developing, and managing standalone digital properties and private commercial initiatives from Roswell, Georgia.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-voidBlack/10 font-mono text-[11px] uppercase tracking-wider text-voidBlack/55">
+              Portfolio &bull; Stewardship &bull; Growth
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 3: VISUAL MONOGRAPH GALLERY (LIGHTBOX ENABLED)                -->
+    <!-- ===================================================================== -->
+    <section id="gallery" class="py-20 bg-alabaster border-b border-voidBlack/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div>
+            <span class="font-mono text-xs uppercase tracking-[0.25em] text-cobaltSpark font-bold block mb-1">02 / Visual Monograph</span>
+            <h2 class="font-editorial text-4xl sm:text-5xl font-bold text-voidBlack">
+              Minimalist Workspace &amp; Design Ethos
+            </h2>
+          </div>
+          <p class="text-sm text-voidBlack/70 max-w-md">
+            Select any frame below to expand in full-screen detail.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+          <!-- Frame 1 -->
+          <div class="group rounded-2xl overflow-hidden bg-white border border-voidBlack/10 shadow-sm hover:shadow-monolith transition-all cursor-pointer lightbox-open" data-img="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1400&q=85" data-caption="Minimalist Executive Workspace &amp; Clear Focus">
+            <div class="h-64 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=85" alt="Clean modern architectural office space" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500">
+            </div>
+            <div class="p-6">
+              <span class="font-mono text-[10px] uppercase tracking-widest text-cobaltSpark font-bold">Environment</span>
+              <h3 class="font-editorial text-xl font-bold text-voidBlack mt-1">Structured Clarity</h3>
+              <p class="text-xs text-voidBlack/70 mt-1.5 leading-relaxed">Uncluttered systems built to keep teams aligned on measurable milestones.</p>
+            </div>
+          </div>
+
+          <!-- Frame 2 -->
+          <div class="group rounded-2xl overflow-hidden bg-white border border-voidBlack/10 shadow-sm hover:shadow-monolith transition-all cursor-pointer lightbox-open" data-img="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=1400&q=85" data-caption="Digital Brand Systems &amp; Editorial Craft">
+            <div class="h-64 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=800&q=85" alt="Minimalist creative design studio desk" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500">
+            </div>
+            <div class="p-6">
+              <span class="font-mono text-[10px] uppercase tracking-widest text-cobaltSpark font-bold">Craft</span>
+              <h3 class="font-editorial text-xl font-bold text-voidBlack mt-1">Bespoke Digital Presence</h3>
+              <p class="text-xs text-voidBlack/70 mt-1.5 leading-relaxed">Tailored visual languages and web architecture engineered for distinction.</p>
+            </div>
+          </div>
+
+          <!-- Frame 3 -->
+          <div class="group rounded-2xl overflow-hidden bg-white border border-voidBlack/10 shadow-sm hover:shadow-monolith transition-all cursor-pointer lightbox-open" data-img="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1400&q=85" data-caption="Strategic Planning &amp; Venture Governance">
+            <div class="h-64 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=85" alt="Strategic planning and document review" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500">
+            </div>
+            <div class="p-6">
+              <span class="font-mono text-[10px] uppercase tracking-widest text-cobaltSpark font-bold">Strategy</span>
+              <h3 class="font-editorial text-xl font-bold text-voidBlack mt-1">Disciplined Execution</h3>
+              <p class="text-xs text-voidBlack/70 mt-1.5 leading-relaxed">Methodical oversight across commercial partnerships and independent projects.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 4: ROSWELL REGISTRY & PRIVACY POLICY                          -->
+    <!-- ===================================================================== -->
+    <section id="roswell" class="py-20 bg-voidBlack text-alabaster">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          
+          <!-- Left Corporate Profile -->
+          <div class="lg:col-span-5 space-y-6">
+            <span class="font-mono text-xs uppercase tracking-[0.25em] text-cobaltSpark-light font-bold block">03 / Corporate Registry</span>
+            <h2 class="font-editorial text-4xl sm:text-5xl font-bold text-white leading-tight">
+              Headquartered in Roswell, Georgia.
+            </h2>
+            <p class="text-sm sm:text-base text-chromeSilver leading-relaxed">
+              LINENINE GROUP LLC is registered in Fulton County, Georgia, operating as a private independent enterprise dedicated to principled commerce and transparent data stewardship.
+            </p>
+
+            <div class="p-6 rounded-2xl bg-slateSurface border border-white/10 space-y-4 font-mono text-xs">
+              <div>
+                <span class="text-[10px] uppercase tracking-wider text-cobaltSpark-light block">Principal Office</span>
+                <p class="text-sm text-white font-sans font-semibold mt-1">12010 Crabapple Lake Dr<br>Roswell, GA 30076-4257, United States</p>
+              </div>
+              <div class="pt-3 border-t border-white/10 flex justify-between">
+                <span class="text-chromeSilver">Legal Entity</span>
+                <span class="text-white font-bold">LINENINE GROUP LLC</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-chromeSilver">Operating Status</span>
+                <span class="text-cobaltSpark-light font-bold">Private Independent</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Accordion (Includes Undated Privacy Policy) -->
+          <div class="lg:col-span-7 space-y-4">
+            <div class="rounded-2xl bg-slateSurface border border-white/10 overflow-hidden">
+              <button type="button" class="line-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4">
+                <span class="font-editorial text-xl font-bold text-white">Enterprise Scope &amp; Independence</span>
+                <i data-lucide="chevron-down" class="w-5 h-5 text-cobaltSpark-light transition-transform"></i>
+              </button>
+              <div class="line-body px-6 pb-6 text-sm text-chromeSilver leading-relaxed">
+                Operating independently from Roswell, Georgia, LINENINE GROUP LLC manages multi-disciplinary commercial projects, digital brand properties, and operational support initiatives with direct principal accountability.
+              </div>
+            </div>
+
+            <div class="rounded-2xl bg-slateSurface border border-white/10 overflow-hidden">
+              <button type="button" class="line-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4">
+                <span class="font-editorial text-xl font-bold text-white">Counterparty &amp; Partnership Correspondence</span>
+                <i data-lucide="chevron-down" class="w-5 h-5 text-cobaltSpark-light transition-transform"></i>
+              </button>
+              <div class="line-body hidden px-6 pb-6 text-sm text-chromeSilver leading-relaxed">
+                For vendor verification, strategic collaboration, or administrative inquiries, reach our desk directly via <span class="text-cobaltSpark-light">contact@linenine.org</span> or by telephone at <span class="text-white">+1 (667) 525-0030</span>.
+              </div>
+            </div>
+
+            <div class="rounded-2xl bg-slateSurface border border-white/10 overflow-hidden">
+              <button type="button" class="line-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4">
+                <span class="font-editorial text-xl font-bold text-white">Privacy Policy &amp; Information Governance</span>
+                <i data-lucide="chevron-down" class="w-5 h-5 text-cobaltSpark-light transition-transform"></i>
+              </button>
+              <div class="line-body hidden px-6 pb-6 text-sm text-chromeSilver leading-relaxed space-y-2">
+                <p>
+                  <strong>Data Collection &amp; Purpose:</strong> LINENINE GROUP LLC collects only the contact details (such as your name, email address, and inquiry notes) voluntarily submitted through our direct correspondence channels for the sole purpose of responding to business and administrative inquiries.
+                </p>
+                <p>
+                  <strong>Confidentiality &amp; Non-Distribution:</strong> All submitted correspondence is treated as strictly confidential. We never sell, rent, or distribute personal or organizational contact data to third-party marketers or external brokers.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 5: DIRECT LINE CONTACT & DISPATCH FORM                        -->
+    <!-- ===================================================================== -->
+    <section id="contact" class="py-20 bg-stoneTint">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          
+          <!-- Left Direct Contact Info -->
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-[0.25em] text-cobaltSpark font-bold block mb-1">04 / Direct Line</span>
+              <h2 class="font-editorial text-4xl sm:text-5xl font-bold text-voidBlack">
+                Initiate Contact.
+              </h2>
+              <p class="text-voidBlack/75 text-sm sm:text-base mt-2 leading-relaxed">
+                Reach LINENINE GROUP LLC directly for partnership inquiries, commercial correspondence, or verification requests.
+              </p>
+            </div>
+
+            <div class="space-y-4">
+              <div class="p-5 rounded-2xl bg-white border border-voidBlack/10 shadow-sm flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3.5">
+                  <div class="w-11 h-11 rounded-xl bg-voidBlack text-white flex items-center justify-center shrink-0">
+                    <i data-lucide="mail" class="w-5 h-5 text-cobaltSpark-light"></i>
+                  </div>
+                  <div>
+                    <span class="font-mono text-[10px] uppercase tracking-wider text-voidBlack/55 block">Electronic Mail</span>
+                    <a href="mailto:contact@linenine.org" class="text-voidBlack font-semibold text-sm hover:text-cobaltSpark break-all">
+                      contact@linenine.org
+                    </a>
+                  </div>
+                </div>
+                <button type="button" id="copy-email-btn" title="Copy Email" class="p-2.5 rounded-xl border border-voidBlack/15 hover:border-cobaltSpark text-voidBlack/70 hover:text-cobaltSpark transition-colors">
+                  <i data-lucide="copy" class="w-4 h-4"></i>
+                </button>
+              </div>
+
+              <div class="p-5 rounded-2xl bg-white border border-voidBlack/10 shadow-sm flex items-center gap-3.5">
+                <div class="w-11 h-11 rounded-xl bg-cobaltSpark text-white flex items-center justify-center shrink-0">
+                  <i data-lucide="phone" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <span class="font-mono text-[10px] uppercase tracking-wider text-voidBlack/55 block">Telephone Line</span>
+                  <a href="tel:+16675250030" class="text-voidBlack font-semibold text-base hover:text-cobaltSpark tabular-nums">
+                    +1 (667) 525-0030
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Form -->
+          <div class="lg:col-span-7">
+            <div class="rounded-3xl bg-white border border-voidBlack/10 p-8 sm:p-10 shadow-monolith">
+              <h3 class="font-editorial text-2xl sm:text-3xl font-bold text-voidBlack mb-1">Direct Correspondence</h3>
+              <p class="font-mono text-xs text-voidBlack/55 mb-6">Addressed to LINENINE GROUP LLC &bull; Roswell, GA</p>
+
+              <form id="line-form" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="sender-name" class="block font-mono text-xs uppercase tracking-wider text-voidBlack/75 font-bold mb-1.5">Full Name / Entity *</label>
+                    <input type="text" id="sender-name" required placeholder="e.g., Claire Sterling" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-voidBlack/15 text-voidBlack text-sm placeholder-voidBlack/35 focus:outline-none focus:border-cobaltSpark">
+                  </div>
+                  <div>
+                    <label for="sender-email" class="block font-mono text-xs uppercase tracking-wider text-voidBlack/75 font-bold mb-1.5">Email Address *</label>
+                    <input type="email" id="sender-email" required placeholder="name@organization.com" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-voidBlack/15 text-voidBlack text-sm placeholder-voidBlack/35 focus:outline-none focus:border-cobaltSpark">
+                  </div>
+                </div>
+
+                <div>
+                  <label for="sender-message" class="block font-mono text-xs uppercase tracking-wider text-voidBlack/75 font-bold mb-1.5">Message Details *</label>
+                  <textarea id="sender-message" rows="4" required placeholder="Provide context regarding your inquiry or partnership proposal..." class="w-full px-4 py-3 rounded-xl bg-alabaster border border-voidBlack/15 text-voidBlack text-sm placeholder-voidBlack/35 focus:outline-none focus:border-cobaltSpark"></textarea>
+                </div>
+
+                <button type="submit" class="w-full py-4 rounded-xl bg-voidBlack hover:bg-cobaltSpark text-white font-mono text-xs font-bold uppercase tracking-widest transition-colors flex items-center justify-center gap-2">
+                  <span>Transmit Message</span>
+                  <i data-lucide="send" class="w-4 h-4"></i>
+                </button>
+              </form>
+
+              <!-- Success State -->
+              <div id="line-success" class="hidden text-center py-8 space-y-3">
+                <div class="w-12 h-12 rounded-full bg-cobaltSpark/15 text-cobaltSpark flex items-center justify-center mx-auto">
+                  <i data-lucide="check" class="w-6 h-6"></i>
+                </div>
+                <h4 class="font-editorial text-2xl font-bold text-voidBlack">Correspondence Prepared</h4>
+                <p class="text-xs text-voidBlack/75 max-w-sm mx-auto">
+                  Thank you, <span id="line-confirm-name" class="font-bold text-voidBlack"></span>. Your message has been prepared for <span class="text-cobaltSpark font-semibold">contact@linenine.org</span>.
+                </p>
+                <div class="pt-2">
+                  <a id="line-mailto" href="mailto:contact@linenine.org" class="px-6 py-2.5 rounded-xl bg-cobaltSpark text-white font-mono text-xs font-bold uppercase tracking-wider inline-block">
+                    Launch Mail Client
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-voidBlack text-chromeSilver py-12 border-t border-white/10 font-mono text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-white/10">
+        <div>
+          <span class="font-editorial text-xl font-bold text-white block">LINENINE GROUP LLC</span>
+          <span class="text-[10px] uppercase tracking-[0.22em] text-cobaltSpark-light block mt-0.5">Private Independent &bull; Roswell, Georgia</span>
+        </div>
+        <div class="text-center md:text-right space-y-1">
+          <p>12010 Crabapple Lake Dr, Roswell, GA 30076-4257, United States</p>
+          <p>
+            Email: <a href="mailto:contact@linenine.org" class="text-cobaltSpark-light hover:underline">contact@linenine.org</a>
+            &nbsp;|&nbsp;
+            Phone: <a href="tel:+16675250030" class="text-white hover:underline">+1 (667) 525-0030</a>
+          </p>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-chromeSilver/50 text-[11px]">
+        <p>&copy; <span id="year-now"></span> LINENINE GROUP LLC. All Rights Reserved.</p>
+        <p>Roswell, Georgia &bull; United States</p>
+      </div>
     </div>
-  </section>
-
-  <section id="contact">
-    <h2>Contactez-nous</h2>
-    <p><strong>Email :</strong> admin@tyusex.shop</p>
-    <p><strong>Téléphone :</strong> +33 7 38 50 26 36</p>
-    <p><strong>Adresse :</strong> Avenue Baratier, Montmorency, 95160, France</p>
-  </section>
-
-  <footer>
-    <p>&copy; 2025 HUNANIMA - Tous droits réservés.</p>
   </footer>
 
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightbox-modal" class="hidden fixed inset-0 z-50 bg-voidBlack/95 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="relative max-w-4xl w-full">
+      <button type="button" id="lightbox-close" aria-label="Close" class="absolute -top-12 right-0 text-white hover:text-cobaltSpark-light p-2">
+        <i data-lucide="x" class="w-8 h-8"></i>
+      </button>
+      <img id="lightbox-img" src="" alt="Expanded View" class="w-full max-h-[80vh] object-contain rounded-2xl border border-cobaltSpark/40">
+      <p id="lightbox-caption" class="text-white text-center font-editorial text-2xl mt-4"></p>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="copy-toast" class="hidden fixed bottom-6 right-6 z-50 px-5 py-3 rounded-xl bg-voidBlack border border-cobaltSpark text-white font-mono text-xs uppercase tracking-wider shadow-lg">
+    Copied: contact@linenine.org
+  </div>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    lucide.createIcons();
+    document.getElementById('year-now').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileDrawer = document.getElementById('mobile-drawer');
+    menuToggle.addEventListener('click', () => mobileDrawer.classList.toggle('hidden'));
+    mobileDrawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileDrawer.classList.add('hidden')));
+
+    // 9-Line Interactive Framework
+    const lines = [
+      { tag: '01 / 09', title: 'Line 01: Venture Conception', desc: 'Identifying high-conviction commercial niches and structuring lean, resilient operating entities from the ground up.' },
+      { tag: '02 / 09', title: 'Line 02: Identity Architecture', desc: 'Crafting distinctive visual systems, domain assets, and clear brand narratives built for credibility.' },
+      { tag: '03 / 09', title: 'Line 03: Digital Infrastructure', desc: 'Deploying clean, fast, compliant web properties engineered for seamless user and partner verification.' },
+      { tag: '04 / 09', title: 'Line 04: Operational Cadence', desc: 'Establishing repeatable administrative workflows and clear documentation standards across initiatives.' },
+      { tag: '05 / 09', title: 'Line 05: Counterparty Alignment', desc: 'Building transparent commercial relationships with suppliers, platforms, and institutional partners.' },
+      { tag: '06 / 09', title: 'Line 06: Capital Discipline', desc: 'Allocating resources thoughtfully with an emphasis on sustainable unit economics and long-term value.' },
+      { tag: '07 / 09', title: 'Line 07: Portfolio Stewardship', desc: 'Overseeing independent holdings and specialized ventures from our Roswell, Georgia headquarters.' },
+      { tag: '08 / 09', title: 'Line 08: Quality Assurance', desc: 'Auditing every deliverable for precision, consistency, and alignment with regulatory best practices.' },
+      { tag: '09 / 09', title: 'Line 09: Enduring Scalability', desc: 'Positioning ventures to adapt cleanly across evolving markets without operational bloat.' }
+    ];
+
+    const linePills = document.querySelectorAll('.line-pill');
+    const lineTag = document.getElementById('line-tag');
+    const lineTitle = document.getElementById('line-title');
+    const lineDesc = document.getElementById('line-desc');
+
+    linePills.forEach((pill, idx) => {
+      pill.addEventListener('click', () => {
+        linePills.forEach(p => {
+          p.classList.remove('bg-cobaltSpark', 'text-white');
+          p.classList.add('bg-slateSurface', 'text-chromeSilver');
+        });
+        pill.classList.remove('bg-slateSurface', 'text-chromeSilver');
+        pill.classList.add('bg-cobaltSpark', 'text-white');
+
+        lineTag.textContent = lines[idx].tag;
+        lineTitle.textContent = lines[idx].title;
+        lineDesc.textContent = lines[idx].desc;
+      });
+    });
+
+    // Registry & Privacy Accordion
+    document.querySelectorAll('.line-toggle').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const body = btn.nextElementSibling;
+        const icon = btn.querySelector('i');
+        const opening = body.classList.contains('hidden');
+        body.classList.toggle('hidden');
+        icon.style.transform = opening ? 'rotate(180deg)' : 'rotate(0deg)';
+      });
+    });
+
+    // Lightbox Modal
+    const lightboxModal = document.getElementById('lightbox-modal');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+    const lightboxClose = document.getElementById('lightbox-close');
+
+    document.querySelectorAll('.lightbox-open').forEach(item => {
+      item.addEventListener('click', () => {
+        lightboxImg.src = item.dataset.img;
+        lightboxCaption.textContent = item.dataset.caption;
+        lightboxModal.classList.remove('hidden');
+      });
+    });
+
+    lightboxClose.addEventListener('click', () => lightboxModal.classList.add('hidden'));
+    lightboxModal.addEventListener('click', (e) => {
+      if (e.target === lightboxModal) lightboxModal.classList.add('hidden');
+    });
+
+    // Copy Email Toast
+    const toast = document.getElementById('copy-toast');
+    const copyEmailFn = () => {
+      navigator.clipboard.writeText('contact@linenine.org').then(() => {
+        toast.classList.remove('hidden');
+        setTimeout(() => toast.classList.add('hidden'), 2400);
+      });
+    };
+    document.getElementById('copy-email-btn').addEventListener('click', copyEmailFn);
+    document.getElementById('hero-copy-btn').addEventListener('click', copyEmailFn);
+
+    // Contact Form Submission
+    const lineForm = document.getElementById('line-form');
+    const lineSuccess = document.getElementById('line-success');
+    const lineConfirmName = document.getElementById('line-confirm-name');
+    const lineMailto = document.getElementById('line-mailto');
+
+    lineForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('sender-name').value.trim();
+      const email = document.getElementById('sender-email').value.trim();
+      const message = document.getElementById('sender-message').value.trim();
+
+      lineConfirmName.textContent = name;
+      const subject = encodeURIComponent(`Correspondence from ${name} — LINENINE GROUP LLC`);
+      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`);
+      lineMailto.href = `mailto:contact@linenine.org?subject=${subject}&body=${body}`;
+
+      lineForm.classList.add('hidden');
+      lineSuccess.classList.remove('hidden');
+    });
+  </script>
 </body>
 </html>
